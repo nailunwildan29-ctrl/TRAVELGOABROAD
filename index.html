@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Go Abroad Travel</title>
+
+    <style>
+      /* ======== INTERNAL CSS ======== */
+        
+      header {
+        background-color: #0b1fd7;
+        text-align: center;
+        padding: 15px 0;
+        color: white;
+      }
+
+      nav {
+        background-color: #0d6efd;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: white;
+        margin: 0 15px;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+        color: yellow;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 50px 0;
+        height: 450px;
+        color: white;
+        text-shadow: 2px 2px 4px #000000;
+        background: url("https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80")
+          no-repeat center center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 35px;
+        font-weight: bold;
+      }
+
+      .container {
+        width: 80%;
+        margin: auto;
+        overflow: hidden;
+        padding: 20px 0;
+      }
+
+      .service {
+  flex: 1;
+  min-width: 250px;
+  background: #188707;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: white; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.service:hover {
+  background: #57ef0c; 
+  transform: translateY(-5px);
+}
+
+.service h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+      form {
+        background: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      input,
+      textarea {
+        width: 99%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      button {
+        background: #4ae20d;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #390313;
+      }
+
+      footer {
+        text-align: center;
+        background: #333;
+        color: white;
+        padding: 10px 0;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Go Abroad Travel</h1>
+      <p>Travel Aman • Murah • Cepat • Professional</p>
+    </header>
+
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <section class="hero" id="beranda">
+      Jelajahi Dunia Bersama Kami
+    </section>
+    <section class="container" id="layanan">
+      <h2 style="text-align: center">Layanan Kami</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Paket Tour Internasional</h3>
+          <p>Eropa, Jepang, Korea, Turki, Dubai, dan banyak lagi.</p>
+        </div>
+        <div class="service">
+          <h3>Paket Tour Nusantara</h3>
+          <p>Bali, Lombok, Labuan Bajo, Bandung, Malang.</p>
+        </div>
+        <div class="service">
+          <h3>Pengurusan Visa</h3>
+          <p>Visa Korea, Jepang, Eropa, dan lainnya.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="tentang">
+      <h2 style="text-align: center">Tentang Kami</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Visi</h3>
+          <p>Menjadi agen perjalanan terbaik dan terpercaya di Indonesia.</p>
+        </div>
+        <div class="service">
+          <h3>Misi</h3>
+          <p>Layanan cepat, aman, dan nyaman untuk seluruh pelanggan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="kontak">
+      <h2 style="text-align: center">Hubungi Kami</h2>
+      <form>
+        <label>Nama</label>
+        <input type="text" placeholder="Masukkan nama Anda" />
+        <label>Email</label>
+        <input type="email" placeholder="Masukkan email Anda" />
+        <label>Pesan</label>
+        <textarea rows="5" placeholder="Masukkan pesan Anda"></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Go Abroad Travel • All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
